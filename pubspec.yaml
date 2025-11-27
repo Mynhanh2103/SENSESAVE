@@ -1,0 +1,40 @@
+name: chame_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  web_socket_channel: ^3.0.3
+  provider: ^6.1.5+1
+  fl_chart: ^1.1.1
+  http: ^1.6.0
+  shared_preferences: ^2.5.3
+  geolocator: ^10.1.0 # Downgrade xuống 10.1.0 (tương thích)
+  flutter_map_location_marker: ^8.0.5
+  google_maps_flutter: ^2.14.0
+  google_maps_flutter_web: ^0.5.14+3
+  mqtt_client: ^10.11.1
+  tflite_flutter: ^0.12.1
+  flutter_map: ^6.1.0 # Downgrade xuống 6.1.0
+  latlong2: ^0.9.0
+  web: 0.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/map.png
